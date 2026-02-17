@@ -1,0 +1,9 @@
+
+{
+  "name": "GenCode AI - Intelligent Multi-Language Compiler",
+  "description": "A high-performance online IDE and compiler with integrated Gemini AI for code generation, debugging, and real-time explanation across multiple programming languages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
